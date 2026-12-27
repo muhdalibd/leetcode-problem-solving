@@ -1,5 +1,5 @@
 <div>
-    <h2>LeetCode Problems</h2>
+    <h2>LeetCode Problems (Strings)</h2>
 </div>
 
 <ol>
